@@ -13,25 +13,25 @@ OllamaTrad est une application Python de traduction intelligente utilisant plusi
 # 🌟 Fonctionnalités principales
 ## Interface graphique moderne
 
-    Formulaire de traduction : Édition multi-lignes avec auto-ajustement de hauteur
-    Arbre JSON : Navigation hiérarchique avec code couleur par état de validation
-    Recherche dans l'arbre : Recherche en temps réel avec navigation entre occurrences (< et >)
-    Chat contextuel : Dialogue direct avec l'IA pour améliorer les traductions
-    Traduction par lot : Sélection de champs et traduction en masse
-    Boutons DeepL intelligents : Affichage du coût en caractères avant traduction
+* Formulaire de traduction : Édition multi-lignes avec auto-ajustement de hauteur
+* Arbre JSON : Navigation hiérarchique avec code couleur par état de validation
+* Recherche dans l'arbre : Recherche en temps réel avec navigation entre occurrences (< et >)
+* Chat contextuel : Dialogue direct avec l'IA pour améliorer les traductions
+* Traduction par lot : Sélection de champs et traduction en masse
+* Boutons DeepL intelligents : Affichage du coût en caractères avant traduction
 
 ## Support multi-providers IA
 
-    Ollama : Modèles locaux (gratuit)
-    OpenAI : GPT-3.5, GPT-4, etc.
-    Mistral AI : Mistral Large, etc.
-    Anthropic : Claude 3 (Sonnet, Opus, Haiku)
-    DeepL : Traduction professionnelle (gratuit jusqu'à 500K caractères/mois)
+* Ollama : Modèles locaux (gratuit)
+* OpenAI : GPT-3.5, GPT-4, etc.
+* Mistral AI : Mistral Large, etc.
+* Anthropic : Claude 3 (Sonnet, Opus, Haiku)
+* DeepL : Traduction professionnelle (gratuit jusqu'à 500K caractères/mois)
 
 ## Gestion avancée des traductions
 
-    Validation : Marquer les traductions comme validées (protégées contre la retraduction)
-    Historique : Rollback pour annuler les modifications
-    Amélioration IA : Baguette magique pour améliorer une traduction existante
-    Détection HTML : Préservation automatique des balises HTML
-    Traduction partielle : Garder une partie de la traduction IA
+* Validation : Marquer les traductions comme validées (protégées contre la retraduction)
+* Historique : Rollback pour annuler les modifications
+* Amélioration IA : Baguette magique pour améliorer une traduction existante
+* Détection HTML : Préservation automatique des balises HTML
+* Traduction partielle : Garder une partie de la traduction IA
