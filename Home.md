@@ -10,8 +10,11 @@ L'objectif est double :
 # OllamaTrad
 
 OllamaTrad est une application Python de traduction intelligente utilisant plusieurs fournisseurs d'IA (Ollama, OpenAI, Mistral, Anthropic, DeepL). Elle permet de traduire et gérer des fichiers JSON complexes avec un format spécial .got.json qui conserve l'original, les traductions, l'historique et l'état de validation.
+
 # 🌟 Fonctionnalités principales
+
 ## Interface graphique moderne
+il existe aussi une partie CLI (ligne de commande), mais elle n'est pas mis en avant actuellement
 
 * Formulaire de traduction : Édition multi-lignes avec auto-ajustement de hauteur
 * Arbre JSON : Navigation hiérarchique avec code couleur par état de validation
